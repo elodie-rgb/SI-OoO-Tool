@@ -1,0 +1,5 @@
+{
+  "name": "Team OOO Board",
+  "description": "A simple application for team members to post their upcoming time off and view the team's schedule.",
+  "requestFramePermissions": []
+}
